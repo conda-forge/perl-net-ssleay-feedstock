@@ -1,6 +1,6 @@
 {% set name = "perl-net-ssleay" %}
-{% set version = "1.96" %}
-{% set sha256 = "ab213691685fb2a576c669cbc8d9266f8165a31563ad15b7c4030b94adfc0753" %}
+{% set version = "1.98" %}
+{% set sha256 = "72c438275fe298494b057d4cf7d15832d24a4f3360d8511083b835de64d21401" %}
 
 package:
   name: perl-net-ssleay
